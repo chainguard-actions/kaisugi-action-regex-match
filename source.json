@@ -4,8 +4,13 @@
   "version": "v1.0.0",
   "commit_sha": "99dfac0ccecf0cb48aa895bb5e2010b812db3a1e",
   "url": "https://github.com/kaisugi/action-regex-match",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/kaisugi/action-regex-match/v1.0.0/sha256-b1af86d09077c7b724e4d8d08e609e267444a4d7367b550b699887a8ae7e9da4.tar.gz",
+    "sha256": "b1af86d09077c7b724e4d8d08e609e267444a4d7367b550b699887a8ae7e9da4",
+    "size_bytes": 21534
+  }
 }
